@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎮 Tic Tac Toe</h1>
+
+<!-- PLAYER SETUP -->
+<div class="setup" id="setup">
+
+<h2>Enter Player Details</h2>
+
+<input type="text" id="playerXName" placeholder="Player X Name">
+
+<input type="file" id="playerXImg" accept="image/*">
+
+<input type="text" id="playerOName" placeholder="Player O Name (Leave empty for AI)">
+
+<input type="file" id="playerOImg" accept="image/*">
+
+<button id="startBtn">Start Game</button>
+
+</div>
+
+
+<!-- SCOREBOARD -->
+<div class="scoreboard" id="scoreboard">
+
+<div class="player-card">
+<img id="avatarX">
+<h3 id="nameX">Player X</h3>
+<p>Score: <span id="scoreX">0</span></p>
+</div>
+
+<div class="player-card">
+<img id="avatarO">
+<h3 id="nameO">Player O</h3>
+<p>Score: <span id="scoreO">0</span></p>
+</div>
+
+</div>
+
+
+<!-- GAME BOARD -->
+<div class="game" id="game">
+
+<div class="board" id="board">
+
+<div class="cell" data-i="0"></div>
+<div class="cell" data-i="1"></div>
+<div class="cell" data-i="2"></div>
+
+<div class="cell" data-i="3"></div>
+<div class="cell" data-i="4"></div>
+<div class="cell" data-i="5"></div>
+
+<div class="cell" data-i="6"></div>
+<div class="cell" data-i="7"></div>
+<div class="cell" data-i="8"></div>
+
+</div>
+
+<div class="info" id="info"></div>
+
+<div class="buttons">
+<button id="restartBtn">Restart</button>
+<button id="backBtn">Back</button>
+</div>
+
+</div>
+
+
+<!-- WINNER POPUP -->
+<div class="overlay" id="overlay">
+
+<div class="popup">
+
+<img id="winnerAvatar">
+
+<h2 id="resultText"></h2>
+
+<button id="newGameBtn">New Game</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
